@@ -1,0 +1,27 @@
+[
+    {
+        "question": "What is NLP?",
+        "answer": "NLP stands for Natural Language Processing. It helps computers understand human language."
+    },
+    {
+        "question": "What is machine learning?",
+        "answer": "Machine Learning is a branch of AI that enables systems to learn from data."
+    },
+    {
+        "question": "What is Python?",
+        "answer": "Python is a popular programming language used for web development, AI, data science, and automation."
+    },
+    {
+        "question": "What is artificial intelligence?",
+        "answer": "Artificial Intelligence is the simulation of human intelligence in machines."
+    },
+    {
+        "question": "Who developed Python?",
+        "answer": "Python was developed by Guido van Rossum."
+    },
+    {
+        "question": "What is data science?",
+        "answer": "Data Science involves extracting knowledge and insights from data."
+    }
+]
+
